@@ -14,10 +14,15 @@ public class Bike extends Vehicle{
     }
 
     @Override
-    String displayVehicleDetails() {
+    public String displayVehicleDetails() {
 
         return "vehicleId:"+getVehicleId()+
-                "vehicleRegistration:"+getVehicleRegistration()+
-                "bikeFuelType: "+fuelType;
+                " vehicleRegistration:"+getVehicleRegistration()+
+                " bikeFuelType: "+fuelType;
+    }
+
+    @Override
+    public void endRide() {
+        System.out.println("bike ride ended \n=====================");
     }
 }

@@ -9,7 +9,7 @@ public class Customer {
     String customerName;
     String customerPhoneNo;
     String customerEmail;
-    Vehicle v;
+
 
 
     public Customer(String customerId, String customerName, String customerPhoneNo, String customerEmail) {
@@ -26,7 +26,7 @@ public class Customer {
             driver.rejectRide();
         }
     }
-    public void pay(Payment payment){
+    public void amount(Payment payment){
         payment.pay();
     }
 }

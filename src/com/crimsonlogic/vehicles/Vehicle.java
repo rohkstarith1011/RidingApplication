@@ -21,7 +21,8 @@ public abstract class Vehicle {
 
     abstract String displayVehicleDetails();
     public void startRide(){
-        System.out.println("ride started");
+        System.out.println("Ride is booked and has started!!!");
     }
-    public void
+    public abstract void endRide();
+//    public void
 }

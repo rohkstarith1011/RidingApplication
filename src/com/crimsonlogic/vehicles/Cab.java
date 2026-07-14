@@ -4,7 +4,7 @@ public class Cab extends Vehicle{
     String fuelType;
     String carType;
     @Override
-    double calculate(double distance) {
+    public double calculate(double distance) {
         return distance*20;
     }
 
@@ -13,12 +13,15 @@ public class Cab extends Vehicle{
         this.fuelType = fuelType;
         this.carType = carType;
     }
-
     @Override
-    String displayVehicleDetails() {
+    public void endRide(){
+        System.out.println("Cab ride ended \n======================");
+    }
+    @Override
+    public String displayVehicleDetails() {
         return "vehicleId:"+getVehicleId()+
-                "vehicleRegistration:"+getVehicleRegistration()+
-                "carFuelType: "+fuelType+
-                "carType:"+carType;
+                " vehicleRegistration:"+getVehicleRegistration()+
+                " carFuelType: "+fuelType+
+                " carType:"+carType;
     }
 }
